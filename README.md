@@ -74,7 +74,9 @@ Before training, replace `MODEL`, `TORCH_DIST`, `DATA`, `SAVE`, and `MEGATRON_LM
 
 ## How to run
 
-Run from the repository root:
+Run all commands from the repository root.
+
+### Training
 
 ```bash
 # For context compaction
@@ -84,6 +86,19 @@ bash examples/search_agent_compact_rl/scripts/train/run_setting_2_qwen3.5_4B_mos
 bash examples/search_agent_subagent_rl/scripts/train/run_qwen3.5_4B_mosaic.sh
 ```
 
+### Evaluation
+
+After [installation](#installation) and `.env` setup, you can evaluate a [released Hugging Face checkpoint](log/README.md#checkpoints) or your checkpoints directly.
+
+```bash
+python3 -m pip install json5
+python3 scripts/eval/prepare_browsecomp.py
+
+hf download sapphirex/qwen3.5-4b-ft-mosaic-compact --local-dir outputs/checkpoints/mosaic-compact
+MODE=compact HF_CHECKPOINT=outputs/checkpoints/mosaic-compact bash scripts/eval/run_browsecomp.sh
+```
+
+Set `MODE` to `single`, `compact`, or `subagent`.
 
 ## Acknowledgements
 
