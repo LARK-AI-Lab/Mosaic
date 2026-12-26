@@ -7,12 +7,17 @@
 <a href="https://arxiv.org/abs/2610.22174"><img src="https://img.shields.io/badge/ArXiv-Paper-red?style=for-the-badge&logo=arxiv" alt="arXiv"></a>
 <a href="https://huggingface.co/papers/2610.22174"><img src="https://img.shields.io/badge/Hugging_Face-Papers-yellow?style=for-the-badge&logo=huggingface" alt="Hugging Face Papers"></a>
 <a href="https://lark-ai-lab.github.io/Mosaic/"><img src="https://img.shields.io/badge/Homepage-Website-blue?style=for-the-badge&logo=googlechrome" alt="Homepage"></a>
+<a href="https://huggingface.co/collections/sapphirex/mosaic-multi-session-agentic-rl"><img src="https://img.shields.io/badge/Hugging_Face-Checkpoints-yellow?style=for-the-badge&logo=huggingface" alt="Hugging Face Checkpoints"></a>
 
 *Before reading our paper, we highly recommend visiting our [Blog](https://lark-ai-lab.github.io/Mosaic/) for a visual introduction to Multi-Session Agentic RL—explore the topic through illustrations rather than dry prose.*
 
 ---
 
 </div>
+
+## News
+
+- **2026/12/26**: We released the [checkpoints](https://huggingface.co/collections/sapphirex/mosaic-multi-session-agentic-rl) and [training logs](log/README.md) for the results reported in the paper and published an [erratum for Figure 4(d)](log/README.md#erratum-for-figure-4d-in-the-original-paper).
 
 ## What's Multi-Session Agentic RL?
 
